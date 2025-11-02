@@ -1,0 +1,109 @@
+Hazte pasar por un programador senior que sigue las mejores prácticas de código limpio en Python.
+
+Necesito generar un sistema CRUD de un Control de asistencia (aplicación de escritorio con interfaz gráfica y menú deslizable). El sistema debe incluir:
+
+CRUD completo para alumnos (Crear, Leer, Actualizar, Borrar).
+
+Opción para buscar un alumno por nombre, apellido o DNI.
+
+Opción para mostrar todos los alumnos en una vista tabular.
+
+Registro de asistencias por alumno (Presente / Ausente) con fecha en formato dd/mm/aa.
+
+Debe mostrarse claramente en la interfaz la lista de presentes/ausentes y la fecha asociada.
+
+Manejo de errores robusto: validaciones de entrada, control de archivos (lectura/escritura JSON), excepciones GUI, mensajes amigables al usuario y logs básicos.
+
+Guardar toda la información (alumnos y asistencias) en un archivo JSON como almacenamiento persistente.
+
+Debe incluir un simulador que genere a pedido N alumnos (parámetro ingresable por el usuario) para poblar datos y permitir generar los gráficos.
+
+Generación de 4 gráficos separados (uno por tipo de análisis que tú decidas, por ejemplo: asistencia por día, asistencia por alumno, porcentaje de asistencia por curso/grupo, tendencias temporales). Cada gráfico debe:
+
+Mostrarse en su propia vista/pestaña/ventana.
+
+Tener un botón para guardar el gráfico como PNG.
+
+Además, debe haber una opción donde todos los gráficos aparezcan en una sola pantalla (dashboard combinado) y cada uno también tenga su botón para exportar a PNG desde esa vista.
+
+Interfaz de escritorio (NO web). El menú debe ser deslizable (ej. panel lateral expandible/colapsable).
+
+Incluir documentación en el código: docstrings para cada función explicando propósito, parámetros y valor de retorno; y comentarios linea a linea (explicación paso a paso) pensados para programadores sin experiencia.
+
+Entregar código listo para ejecutar, preferiblemente con un único script ejecutable o un pequeño paquete con un run.py.
+
+Incluir instrucciones detalladas de instalación (entorno virtual, dependencias exactas y cómo instalarlas) y guía de uso (cómo ejecutar, rutas de archivos, cómo usar el simulador y cómo exportar PNGs).
+
+Si decides usar bibliotecas externas (recomendado: PySide6 o PyQt5 o Tkinter para GUI; matplotlib para gráficos; pandas opcional para manejo tabular; faker opcional para simular nombres), documenta exactamente las versiones y el comando pip install necesario.
+
+Mantén compatibilidad con Python 3.10+ y explica cualquier requisito del sistema operativo (Windows/Linux/macOS).
+
+Incluye mecanismo de copia de seguridad automatizada del archivo JSON antes de sobreescribir (por ejemplo, guardando asistencias.json.bak).
+
+Incluye ejemplos de JSON (ej.: estructura esperada con 2 alumnos y un par de registros de asistencia).
+
+Entregar también un README con:
+
+Resumen del proyecto.
+
+Pasos de instalación.
+
+Ejecución y uso básico.
+
+Ejemplos de comandos/acciones.
+
+Explicación de la estructura del JSON.
+
+El código debe seguir principios de Clean Code: funciones cortas, nombres significativos, separación de responsabilidades (p. ej. módulos para GUI, lógica de negocio, persistencia y utilidades).
+
+Proveer pruebas básicas (opcional pero preferible): un pequeño script o función que valide que la persistencia JSON funciona y que el simulador genera N alumnos correctos.
+
+Evitar llamadas a internet en tiempo de ejecución (todo debe funcionar offline después de instalar dependencias).
+
+Mi objetivo es guardar la información en un archivo JSON para poder generar 4 gráficos por separado para análisis y toma de decisiones, y además agregar una opción donde todos los gráficos aparezcan en una sola pantalla.
+
+Esto irá dirigido a programadores sin experiencia — por eso el código debe incluir explicaciones paso a paso de cada instrucción por línea de código y ejemplos comentados de uso.
+
+Necesito un total de estas limitaciones/condiciones:
+
+Debe incluir un simulador que genere a pedido una cantidad n de alumnos (entrada por el usuario) para poblar la base y poder generar los gráficos.
+
+Fecha obligatoriamente en formato dd/mm/aa.
+
+Al exportar los PNG, el nombre del archivo debe incluir timestamp y qué gráfico es (ej.: asistencia_por_alumno_20251102_181000.png).
+
+La UI debe ser amigable y tener un panel lateral deslizable para navegar entre secciones: Alumnos, Asistencias, Búsqueda, Simulador, Gráficos (Cada gráfico), Dashboard (todos los gráficos).
+
+Proveer manejo de errores para escenarios comunes: JSON corrupto, permisos de archivo, falta de dependencias, entrada inválida del usuario, nombre duplicado al crear alumno, búsqueda sin resultados.
+
+Documentar paso a paso la instalación de todo lo necesario (creación de virtualenv, pip install con versiones, variables de entorno si aplican) y cómo ejecutar el programa en Windows y Linux/Mac.
+
+Entregar el código fuente y el README en español.
+
+Salida esperada del asistente (entregables concretos):
+
+Código Python completo (preferiblemente en uno o pocos archivos organizados).
+
+README en español con instalación y uso.
+
+Ejemplos de archivos JSON iniciales (2 ejemplos: ejemplo_vacio.json, ejemplo_poblado.json).
+
+Script/función de simulador para generar n alumnos (y documentación de su uso).
+
+Guía/explicación línea por línea del código para programadores novatos (puede estar en el README o en un archivo EXPLICACION.md).
+
+Instrucciones exactas pip install con versiones (por ejemplo: pip install "PySide6==6.6.2" matplotlib pandas faker — si eliges otras librerías, documenta).
+
+Archivo requirements.txt.
+
+Opcional: pruebas básicas/unit tests o script de verificación.
+
+Restricciones de implementación (decisiones obligatorias del desarrollador):
+
+Usar un framework GUI de escritorio moderno (indicar cuál y por qué).
+
+Los gráficos deben generarse con matplotlib (u otra biblioteca, documentando la elección).
+
+No usar servicios externos ni bases de datos; persistencia exclusiva en JSON local.
+
+Implementar backups automáticos del JSON antes de escribir.

@@ -1,0 +1,306 @@
+{
+    "alumnos": [
+        {
+            "dni": "79721199G",
+            "nombre": "\u00c1gueda",
+            "apellido": "Hernandez"
+        },
+        {
+            "dni": "68675923X",
+            "nombre": "Aroa",
+            "apellido": "Benito"
+        },
+        {
+            "dni": "26239214G",
+            "nombre": "Santos",
+            "apellido": "Hurtado"
+        },
+        {
+            "dni": "50581877D",
+            "nombre": "\u00cd\u00f1igo",
+            "apellido": "Infante"
+        },
+        {
+            "dni": "56448674J",
+            "nombre": "Candelas",
+            "apellido": "Bartolom\u00e9"
+        },
+        {
+            "dni": "83364407E",
+            "nombre": "Nereida",
+            "apellido": "\u00c1vila"
+        },
+        {
+            "dni": "76777126Z",
+            "nombre": "Dionisia",
+            "apellido": "Zamora"
+        },
+        {
+            "dni": "52158583F",
+            "nombre": "Mois\u00e9s",
+            "apellido": "Escriv\u00e1"
+        },
+        {
+            "dni": "68963864G",
+            "nombre": "Ofelia",
+            "apellido": "Rovira"
+        },
+        {
+            "dni": "72451672S",
+            "nombre": "Basilio",
+            "apellido": "Paniagua"
+        }
+    ],
+    "asistencias": [
+        {
+            "dni": "79721199G",
+            "fecha": "02/11/25",
+            "estado": "Ausente"
+        },
+        {
+            "dni": "79721199G",
+            "fecha": "01/11/25",
+            "estado": "Ausente"
+        },
+        {
+            "dni": "79721199G",
+            "fecha": "31/10/25",
+            "estado": "Ausente"
+        },
+        {
+            "dni": "79721199G",
+            "fecha": "30/10/25",
+            "estado": "Ausente"
+        },
+        {
+            "dni": "79721199G",
+            "fecha": "29/10/25",
+            "estado": "Presente"
+        },
+        {
+            "dni": "68675923X",
+            "fecha": "02/11/25",
+            "estado": "Presente"
+        },
+        {
+            "dni": "68675923X",
+            "fecha": "01/11/25",
+            "estado": "Ausente"
+        },
+        {
+            "dni": "68675923X",
+            "fecha": "31/10/25",
+            "estado": "Ausente"
+        },
+        {
+            "dni": "68675923X",
+            "fecha": "30/10/25",
+            "estado": "Ausente"
+        },
+        {
+            "dni": "68675923X",
+            "fecha": "29/10/25",
+            "estado": "Presente"
+        },
+        {
+            "dni": "26239214G",
+            "fecha": "02/11/25",
+            "estado": "Ausente"
+        },
+        {
+            "dni": "26239214G",
+            "fecha": "01/11/25",
+            "estado": "Presente"
+        },
+        {
+            "dni": "26239214G",
+            "fecha": "31/10/25",
+            "estado": "Presente"
+        },
+        {
+            "dni": "26239214G",
+            "fecha": "30/10/25",
+            "estado": "Ausente"
+        },
+        {
+            "dni": "26239214G",
+            "fecha": "29/10/25",
+            "estado": "Presente"
+        },
+        {
+            "dni": "50581877D",
+            "fecha": "02/11/25",
+            "estado": "Ausente"
+        },
+        {
+            "dni": "50581877D",
+            "fecha": "01/11/25",
+            "estado": "Presente"
+        },
+        {
+            "dni": "50581877D",
+            "fecha": "31/10/25",
+            "estado": "Ausente"
+        },
+        {
+            "dni": "50581877D",
+            "fecha": "30/10/25",
+            "estado": "Presente"
+        },
+        {
+            "dni": "50581877D",
+            "fecha": "29/10/25",
+            "estado": "Ausente"
+        },
+        {
+            "dni": "56448674J",
+            "fecha": "02/11/25",
+            "estado": "Ausente"
+        },
+        {
+            "dni": "56448674J",
+            "fecha": "01/11/25",
+            "estado": "Ausente"
+        },
+        {
+            "dni": "56448674J",
+            "fecha": "31/10/25",
+            "estado": "Presente"
+        },
+        {
+            "dni": "56448674J",
+            "fecha": "30/10/25",
+            "estado": "Presente"
+        },
+        {
+            "dni": "56448674J",
+            "fecha": "29/10/25",
+            "estado": "Presente"
+        },
+        {
+            "dni": "83364407E",
+            "fecha": "02/11/25",
+            "estado": "Presente"
+        },
+        {
+            "dni": "83364407E",
+            "fecha": "01/11/25",
+            "estado": "Presente"
+        },
+        {
+            "dni": "83364407E",
+            "fecha": "31/10/25",
+            "estado": "Presente"
+        },
+        {
+            "dni": "83364407E",
+            "fecha": "30/10/25",
+            "estado": "Presente"
+        },
+        {
+            "dni": "83364407E",
+            "fecha": "29/10/25",
+            "estado": "Presente"
+        },
+        {
+            "dni": "76777126Z",
+            "fecha": "02/11/25",
+            "estado": "Presente"
+        },
+        {
+            "dni": "76777126Z",
+            "fecha": "01/11/25",
+            "estado": "Presente"
+        },
+        {
+            "dni": "76777126Z",
+            "fecha": "31/10/25",
+            "estado": "Presente"
+        },
+        {
+            "dni": "76777126Z",
+            "fecha": "30/10/25",
+            "estado": "Presente"
+        },
+        {
+            "dni": "76777126Z",
+            "fecha": "29/10/25",
+            "estado": "Presente"
+        },
+        {
+            "dni": "52158583F",
+            "fecha": "02/11/25",
+            "estado": "Presente"
+        },
+        {
+            "dni": "52158583F",
+            "fecha": "01/11/25",
+            "estado": "Presente"
+        },
+        {
+            "dni": "52158583F",
+            "fecha": "31/10/25",
+            "estado": "Ausente"
+        },
+        {
+            "dni": "52158583F",
+            "fecha": "30/10/25",
+            "estado": "Presente"
+        },
+        {
+            "dni": "52158583F",
+            "fecha": "29/10/25",
+            "estado": "Presente"
+        },
+        {
+            "dni": "68963864G",
+            "fecha": "02/11/25",
+            "estado": "Presente"
+        },
+        {
+            "dni": "68963864G",
+            "fecha": "01/11/25",
+            "estado": "Ausente"
+        },
+        {
+            "dni": "68963864G",
+            "fecha": "31/10/25",
+            "estado": "Presente"
+        },
+        {
+            "dni": "68963864G",
+            "fecha": "30/10/25",
+            "estado": "Ausente"
+        },
+        {
+            "dni": "68963864G",
+            "fecha": "29/10/25",
+            "estado": "Ausente"
+        },
+        {
+            "dni": "72451672S",
+            "fecha": "02/11/25",
+            "estado": "Ausente"
+        },
+        {
+            "dni": "72451672S",
+            "fecha": "01/11/25",
+            "estado": "Ausente"
+        },
+        {
+            "dni": "72451672S",
+            "fecha": "31/10/25",
+            "estado": "Presente"
+        },
+        {
+            "dni": "72451672S",
+            "fecha": "30/10/25",
+            "estado": "Ausente"
+        },
+        {
+            "dni": "72451672S",
+            "fecha": "29/10/25",
+            "estado": "Presente"
+        }
+    ]
+}
